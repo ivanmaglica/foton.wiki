@@ -1,1 +1,1 @@
-Welcome to the foton wiki!
+Welcome to the Project Foton wiki!
